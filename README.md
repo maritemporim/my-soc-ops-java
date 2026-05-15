@@ -2,50 +2,72 @@
 
 # Soc Ops
 
-Social Bingo game for in-person mixers. Find people who match the questions and get 5 in a row!
+A playful Spring Boot social bingo experience for team mixers, workshops, and icebreaker sessions.
 
-📚 **[View Lab Guide](workshop/GUIDE.md)**
-
----
-
-## 📚 Lab Guide
-
-| Part | Title |
-|------|-------|
-| [**00**](workshop/00-overview.md) | Overview & Checklist |
-| [**01**](workshop/01-setup.md) | Setup & Context Engineering |
-| [**02**](workshop/02-design.md) | Design-First Frontend |
-| [**03**](workshop/03-quiz-master.md) | Custom Quiz Master |
-| [**04**](workshop/04-multi-agent.md) | Multi-Agent Development |
-
-> 📝 Lab guides are also available in the [`workshop/`](workshop/) folder for offline reading.
+This repo is both a working app and a learning lab: build a live Java + Thymeleaf application, generate fun bingo prompts, and explore agent-powered development workflows.
 
 ---
 
-## Prerequisites
+## 🚀 Why Soc Ops?
 
-- [Java 21 JDK](https://adoptium.net/) or higher
-- [Apache Maven 3.9+](https://maven.apache.org/) (or use the included Maven Wrapper)
+- Turn in-person networking into a game.
+- Generate a fresh bingo board of icebreaker prompts on every visit.
+- Keep the app simple, accessible, and easy to run with the included Maven wrapper.
+- Use the project as a hands-on workshop for design, code, and agent-led development.
 
-## Run
+---
+
+## ✨ What’s inside
+
+- `socops/src/main/java` — Java backend and controller code
+- `socops/src/main/resources/templates/game.html` — Thymeleaf game UI
+- `socops/src/main/resources/static/css/app.css` — visual styling and utilities
+- `socops/src/main/java/com/socops/service/BoardAssembler.java` — board generation logic
+- `socops/src/main/java/com/socops/data/IcebreakerPrompts.java` — prompt bank for the bingo game
+
+---
+
+## 🎯 Quick start
 
 ```bash
 cd socops
 ./mvnw spring-boot:run
 ```
 
-## Build
+Then open:
+
+`http://127.0.0.1:8080`
+
+---
+
+## 🧪 Build & test
 
 ```bash
 cd socops
 ./mvnw clean package
-```
-
-## Test
-
-```bash
-cd socops
 ./mvnw test
 ```
 
-Deploys automatically to GitHub Pages on push to `main`.
+---
+
+## 🧭 Workshop guide
+
+Follow the built-in lab experience:
+
+| Part | Focus |
+|------|-------|
+| [00](workshop/00-overview.md) | Overview & checklist |
+| [01](workshop/01-setup.md) | Environment setup & context engineering |
+| [02](workshop/02-design.md) | Design-first frontend |
+| [03](workshop/03-quiz-master.md) | Quiz prompt customization |
+| [04](workshop/04-multi-agent.md) | Multi-agent development |
+
+> Start with `workshop/GUIDE.md` for the full step-by-step experience.
+
+---
+
+## 📌 Notes
+
+- Always use the Maven wrapper in `socops/`.
+- This repo is intended for rapid experimentation, so small design and workflow changes are welcome.
+- Pushes to `main` deploy automatically to GitHub Pages.

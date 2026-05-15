@@ -12,7 +12,134 @@ body {
 body {
     font-family: system-ui, -apple-system, sans-serif;
     -webkit-tap-highlight-color: transparent;
+    color: #2e2d2b;
+    background: radial-gradient(circle at 15% 12%, rgba(255,255,255,0.95), transparent 18%),
+                radial-gradient(circle at 80% 10%, rgba(255,255,255,0.88), transparent 16%),
+                linear-gradient(180deg, #f7ebdb 0%, #f0ddc8 45%, #f8f1e6 100%);
+    background-attachment: fixed;
 }
+
+.sticker-page {
+    background: none;
+}
+
+.sticker-card {
+    background: rgba(255,255,255,0.94);
+    border: 1px solid rgba(231, 186, 140, 0.85);
+    border-radius: 2rem;
+    box-shadow: 0 28px 48px rgba(15, 23, 42, 0.12);
+    backdrop-filter: blur(10px);
+}
+
+.sticker-panel {
+    background: rgba(255,255,255,0.98);
+    border: 1px solid rgba(228, 189, 152, 0.8);
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.7);
+}
+
+.sticker-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    background: #f7d4a8;
+    color: #7b471a;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    box-shadow: 0 10px 18px rgba(15, 23, 42, 0.08);
+}
+
+.sticker-button {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #ffffff;
+    border-radius: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    box-shadow: 0 16px 26px rgba(217, 119, 6, 0.28);
+}
+
+.sticker-button:hover {
+    transform: translateY(-1px);
+}
+
+.sticker-button:active {
+    transform: translateY(0);
+}
+
+.sticker-action {
+    background: #fff6ee;
+    border: 1px solid #f2d3b2;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.95), 0 10px 18px rgba(15,23,42,0.07);
+    color: #7b4e21;
+}
+
+.sticker-banner {
+    background: linear-gradient(135deg, #fff4ca, #fcd34d);
+    border: 1px solid #fbbf24;
+    color: #92400e;
+    border-radius: 9999px;
+    box-shadow: 0 12px 22px rgba(251, 191, 36, 0.18);
+}
+
+.sticker-grid {
+    padding: 1rem;
+    background: rgba(255,255,255,0.82);
+    border: 1px dashed rgba(231, 186, 140, 0.7);
+    border-radius: 2.25rem;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.86), 0 24px 50px rgba(31, 41, 55, 0.09);
+}
+
+.sticker-tile {
+    background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+    border: 1px solid rgba(214, 178, 132, 0.75);
+    box-shadow: 0 16px 26px rgba(15, 23, 42, 0.1), inset 0 1px 2px rgba(255,255,255,0.85);
+    position: relative;
+    overflow: hidden;
+}
+
+.sticker-tile::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 30% 18%, rgba(255,255,255,0.72), transparent 16%);
+    pointer-events: none;
+}
+
+.sticker-tile-blank { color: #3c3a3a; }
+
+.sticker-tile-marked {
+    background: linear-gradient(180deg, #effaf5 0%, #dcfce7 100%);
+    border-color: #86efac;
+    color: #166534;
+}
+
+.sticker-tile-selected {
+    background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+.sticker-tile-marked::after,
+.sticker-tile-selected::after {
+    content: "";
+    position: absolute;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    width: 0.9rem;
+    height: 0.9rem;
+    background: rgba(255,255,255,0.8);
+    border-radius: 50%;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 1px 2px rgba(0,0,0,0.08);
+}
+
+.text-gray-650 { color: #5f5f67; }
+
+.rounded-full { border-radius: 9999px; }
+.rounded-3xl { border-radius: 1.5rem; }
+.rounded-\[2rem\] { border-radius: 2rem; }
+.tracking-\[0\.25em\] { letter-spacing: 0.25em; }
+.shadow-2xl { box-shadow: 0 25px 50px rgba(0,0,0,0.12); }
 
 /* ── sizing ────────────────────────────────────────────────────── */
 .h-full  { height: 100%; }
